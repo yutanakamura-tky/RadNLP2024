@@ -2,7 +2,7 @@
 
 This package reproduces the revised RadNLP 2024 overview analyses for JMIR Medical Informatics manuscript 107996. It separates leaderboard-selected runs from validation-selected representatives and compares fresh calculations with frozen final-analysis reference results.
 
-The core comparisons have passed in Python 3.12.14. The Japanese submission-frequency duplicate-record discrepancy has been resolved. The tumor-size proxy counts have also been reproduced from adjudicated consensus annotations. The analysis code is distributed under the MIT License. Participant predictions and organizer annotation inputs are not distributed in this repository; they are available from the authors on request. No tagged release or DOI is assigned yet.
+The core comparisons have passed in Python 3.12.14. The Japanese submission-frequency duplicate-record discrepancy has been resolved. The tumor-size proxy counts have also been reproduced from adjudicated consensus annotations. The analysis code is distributed under the MIT License. Participant predictions and organizer annotation inputs are not distributed in this repository; they are available from the authors on request. The analysis code for the published RadNLP 2024 overview paper is archived in [release v1.0.0](https://github.com/yutanakamura-tky/RadNLP2024/releases/tag/v1.0.0).
 
 ## Installation and execution
 
@@ -71,4 +71,4 @@ The analysis source code and accompanying software documentation are licensed un
 
 For the private reproduction inputs, contact corresponding author Yuta Nakamura as listed in the manuscript, or open a [data access request issue](https://github.com/yutanakamura-tky/RadNLP2024/issues/new) containing your Hugging Face username and the inputs/analyses you need. The authors will coordinate provision privately; do not attach credentials or private data to a public issue. Details are in [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md).
 
-Please cite *Automated Lung Cancer Staging From English and Japanese Radiology Reports: The NTCIR-18 RadNLP 2024 Shared Task* and the exact repository commit used. Manuscript 107996 is under revision; no final journal DOI or release identifier is asserted here.
+Please cite [Nakamura et al., *JMIR Medical Informatics* 2026;14:e107996](https://doi.org/10.2196/107996) and record the exact repository commit used. The article cites [release v1.0.0](https://github.com/yutanakamura-tky/RadNLP2024/releases/tag/v1.0.0).
